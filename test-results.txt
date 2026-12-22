@@ -1,0 +1,9 @@
+Verified: Python 3.12, MCP SDK 1.29.0, openpyxl 3.1.5.
+Actual MCP stdio session: PASS (discovery, prepare, preview, denial, approval, export and repeat denial).
+test_bad_value (test_agent.ParserTests.test_bad_value) ... ok
+test_catalogue_totals (test_agent.ParserTests.test_catalogue_totals) ... ok
+test_duplicates (test_agent.ParserTests.test_duplicates) ... ok
+test_formula_label (test_agent.ParserTests.test_formula_label) ... ok
+test_unapproved_source (test_agent.ParserTests.test_unapproved_source) ... ok
+Local HTTP source: PASS (three validated rows from loopback).
+Ran 7 tests; OK.
